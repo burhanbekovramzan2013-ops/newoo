@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>newoo — биография</title>
+<meta name="claude:search" content="Личный сайт-биография видеомонтажёра newoo: простой рассказ о себе, о любви к монтажу видео, ссылки на Telegram и TikTok и предложение сделать такой же сайт. Спокойный мягкий дизайн с анимациями на Anime.js. Похоже на личную страницу-визитку.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#eef3ee;--fg:#1d2a24;--muted:#56655d;--card:#ffffff;--line:#d7e1d9;--a:#2f8f6b;--a2:#f2a65a;--on:#ffffff;--sh:0 10px 30px -14px rgba(29,42,36,.25);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1713;--fg:#e8f0ea;--muted:#9bb0a3;--card:#16211b;--line:#25352c;--a:#4fc79a;--a2:#f2b36f;--on:#0f1713;--sh:0 10px 30px -14px rgba(0,0,0,.6)}}
+:root[data-theme="dark"]{--bg:#0f1713;--fg:#e8f0ea;--muted:#9bb0a3;--card:#16211b;--line:#25352c;--a:#4fc79a;--a2:#f2b36f;--on:#0f1713;--sh:0 10px 30px -14px rgba(0,0,0,.6)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;line-height:1.7;overflow-x:hidden}
+#fx{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.dot{position:absolute;border-radius:50%;background:radial-gradient(circle,var(--a),transparent 70%);opacity:.18}
+.dot:nth-child(even){background:radial-gradient(circle,var(--a2),transparent 70%)}
+main{position:relative;z-index:1;max-width:780px;margin:0 auto;padding:0 20px 60px}
+section{padding:64px 0 6px}
+.hero{min-height:90vh;display:flex;flex-direction:column;justify-content:center}
+.tag{display:inline-block;width:max-content;padding:7px 16px;border-radius:99px;background:var(--card);border:1px solid var(--line);color:var(--a);font-size:14px;font-weight:600;box-shadow:var(--sh)}
+h1{font-size:clamp(56px,17vw,120px);line-height:1;margin:22px 0 12px;letter-spacing:-3px;font-weight:800}
+h1 .l{display:inline-block;color:var(--fg)}
+h1 .l:last-child{color:var(--a)}
+.sub{font-size:clamp(18px,4.4vw,24px);color:var(--muted);min-height:1.7em}
+.cur{display:inline-block;width:3px;height:1.05em;background:var(--a2);vertical-align:-4px;margin-left:3px;border-radius:2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+a.btn{display:inline-flex;align-items:center;padding:14px 26px;border-radius:99px;text-decoration:none;font-weight:700;color:var(--on);background:var(--a);box-shadow:var(--sh);transition:transform .2s}
+a.btn.o{background:var(--card);color:var(--fg);border:1px solid var(--line)}
+a.btn:hover{transform:translateY(-3px)}
+h2{font-size:clamp(26px,6.5vw,36px);margin:0 0 18px;font-weight:800;letter-spacing:-.5px;display:flex;align-items:center;gap:12px}
+h2:before{content:"";width:28px;height:6px;border-radius:6px;background:var(--a2)}
+.rv{opacity:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:26px;box-shadow:var(--sh)}
+.card p{margin:0;font-size:17px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.chip{padding:8px 16px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--muted)}
+.soc{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.soc a{display:block;text-decoration:none;color:var(--fg);transition:transform .2s}
+.soc a:hover{transform:translateY(-4px)}
+.soc small{color:var(--muted)}
+.soc b{font-size:22px;display:block}
+.cta{text-align:center;padding:40px 24px;background:var(--a);border:none;color:var(--on)}
+.cta h3{font-size:clamp(26px,6vw,34px);margin:0 0 10px;font-weight:800;line-height:1.15}
+.cta p{margin:0 auto 22px;max-width:520px;opacity:.92}
+.cta ul{list-style:none;padding:0;margin:0 0 26px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.cta li{background:rgba(255,255,255,.2);border-radius:99px;padding:5px 14px;font-size:13px;font-weight:600}
+.cta a.btn{background:var(--card);color:var(--fg);box-shadow:none}
+footer{text-align:center;color:var(--muted);padding:44px 0 10px;font-size:14px}
+#tg{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:5;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:19px;cursor:pointer;box-shadow:var(--sh)}
+@media (prefers-reduced-motion:reduce){.cur{animation:none}}
+</style>
+</head>
+<body>
+<div id="fx"></div>
+<button id="tg" aria-label="Сменить тему">◐</button>
+<main>
+<section class="hero">
+  <span class="tag rv">добро пожаловать</span>
+  <h1 id="name" aria-label="newoo"></h1>
+  <div class="sub rv"><span id="typed"></span><span class="cur"></span></div>
+  <div class="btns rv">
+    <a class="btn" href="https://t.me/newoo_w" target="_blank" rel="noopener">Telegram</a>
+    <a class="btn o" href="https://www.tiktok.com/@newoovfx" target="_blank" rel="noopener">TikTok</a>
+  </div>
+</section>
+
+<section>
+  <h2 class="rv">Обо мне</h2>
+  <div class="card rv">
+    <p>Я простой человек без лишнего пафоса. Не пытаюсь казаться кем-то особенным или гнаться за каждым шумом вокруг — просто живу в своём ритме и занимаюсь тем, что реально приносит удовольствие.</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="rv">Что мне нравится делать</h2>
+  <div class="card rv">
+    <p>Больше всего меня затягивает монтаж видео. Мне нравится сам процесс: отбирать нужные кадры, подгонять склейки точно в бит, крутить переходы, цвета и звук, пока картинка не начнёт «дышать» и передавать нужное настроение. Иногда на одно короткое видео уходит куча времени и несколько переделок, но когда всё складывается так, как было в голове — это лучший кайф.</p>
+  </div>
+  <div class="chips">
+    <span class="chip rv">Монтаж</span><span class="chip rv">Склейки в бит</span><span class="chip rv">Переходы</span><span class="chip rv">Цвет</span><span class="chip rv">Звук</span>
+  </div>
+</section>
+
+<section>
+  <h2 class="rv">Про этот сайт</h2>
+  <div class="card rv">
+    <p>Я сделал эту страницу, чтобы собрать всё своё в одном простом и понятном месте. Здесь нет длинных резюме, сложных терминов и громких обещаний — только я, мои работы и ссылки, по которым меня можно найти.</p>
+  </div>
+</section>
+
+<section>
+  <h2 class="rv">Где меня найти</h2>
+  <div class="soc">
+    <a class="card rv" href="https://t.me/newoo_w" target="_blank" rel="noopener"><small>Telegram</small><b>@newoo_w</b></a>
+    <a class="card rv" href="https://www.tiktok.com/@newoovfx" target="_blank" rel="noopener"><small>TikTok</small><b>@newoovfx</b></a>
+  </div>
+</section>
+
+<section>
+  <div class="card cta rv">
+    <h3>Хочешь такой же сайт?</h3>
+    <p>Я могу сделать вам похожий сайт-биографию или визитку: с вашим текстом, цветами, ссылками и такими же плавными анимациями.</p>
+    <ul><li>Свой дизайн</li><li>Анимации</li><li>Под телефон</li><li>Быстро</li></ul>
+    <a class="btn" href="https://t.me/newoo_w" target="_blank" rel="noopener">Заказать в Telegram</a>
+  </div>
+</section>
+<footer class="rv">© <span id="yr">2026</span> newoo</footer>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+<script>
+(function(){
+try{document.getElementById('yr').textContent=new Date().getFullYear()}catch(e){}
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+var root=document.documentElement;
+document.getElementById('tg').onclick=function(){
+  var dark=root.getAttribute('data-theme')?root.getAttribute('data-theme')==='dark':matchMedia('(prefers-color-scheme:dark)').matches;
+  root.setAttribute('data-theme',dark?'light':'dark');
+};
+var nm=document.getElementById('name');
+'newoo'.split('').forEach(function(c){var s=document.createElement('span');s.className='l';s.textContent=c;s.style.opacity=0;nm.appendChild(s)});
+var fx=document.getElementById('fx');
+for(var i=0;i<12;i++){
+  var d=document.createElement('div');d.className='dot';
+  var sz=60+Math.random()*160;
+  d.style.cssText='width:'+sz+'px;height:'+sz+'px;left:'+Math.random()*100+'%;top:'+Math.random()*100+'%';
+  fx.appendChild(d);
+}
+var phrases=['монтаж видео','живу в своём ритме','делаю то, что приносит удовольствие','всегда на связи в Telegram'];
+var el=document.getElementById('typed'),pi=0,ci=0,del=false;
+function tick(){
+  var p=phrases[pi];
+  el.textContent=p.slice(0,ci);
+  if(!del&&ci===p.length){del=true;return setTimeout(tick,1400)}
+  if(del&&ci===0){del=false;pi=(pi+1)%phrases.length}
+  ci+=del?-1:1;
+  setTimeout(tick,del?28:55);
+}
+if(reduce){el.textContent=phrases[0];
+  document.querySelectorAll('.rv,.l').forEach(function(e){e.style.opacity=1});return}
+tick();
+if(window.anime){
+  anime({targets:'.dot',translateX:function(){return anime.random(-80,80)},translateY:function(){return anime.random(-80,80)},scale:function(){return anime.random(8,14)/10},duration:function(){return anime.random(4000,8000)},direction:'alternate',loop:true,easing:'easeInOutSine'});
+  anime.timeline({easing:'easeOutExpo'})
+    .add({targets:'.hero .tag',opacity:[0,1],translateY:[20,0],duration:700})
+    .add({targets:'#name .l',opacity:[0,1],translateY:[60,0],rotate:[-12,0],duration:900,delay:anime.stagger(110)},'-=400')
+    .add({targets:'.hero .sub',opacity:[0,1],translateY:[20,0],duration:700},'-=500')
+    .add({targets:'.hero .btns',opacity:[0,1],translateY:[20,0],duration:700},'-=500');
+  anime({targets:'#name .l',translateY:[0,-6],duration:1600,delay:anime.stagger(150,{start:1800}),direction:'alternate',loop:true,easing:'easeInOutSine'});
+  var heroRv=document.querySelectorAll('.hero .rv');
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(x){if(x.isIntersecting){io.unobserve(x.target);
+      anime({targets:x.target,opacity:[0,1],translateY:[32,0],duration:800,easing:'easeOutCubic'})}});
+  },{threshold:.15});
+  document.querySelectorAll('.rv').forEach(function(e){if(!Array.prototype.includes.call(heroRv,e))io.observe(e)});
+}else{
+  document.querySelectorAll('.rv,.l').forEach(function(e){e.style.opacity=1});
+}
+})();
+</script>
+</body>
+</html>
